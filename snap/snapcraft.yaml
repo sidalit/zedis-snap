@@ -5,10 +5,25 @@ title: Zedis
 icon: snap/gui/zedis.png
 summary: A native Redis and Valkey desktop client
 description: |
-  Zedis is a GPU-accelerated desktop client for Redis and Valkey. Browse
-  and edit keys, inspect metrics and memory, run commands, and manage
-  standalone, Sentinel and cluster connections with TLS and SSH tunnels.
-  Import connection profiles, compare databases and export data.
+  Zedis is a GPU-accelerated desktop client for Redis and Valkey. Browse and
+  edit keys, inspect metrics and memory, run commands, and manage standalone,
+  Sentinel and cluster connections with TLS and SSH tunnels. Import connection
+  profiles, compare databases and export data.
+
+  **Requirements**
+
+  Zedis needs a working GPU and an existing Redis or Valkey server.
+
+  **Getting started**
+
+  Open Zedis from your application menu and add a connection to your server.
+
+  **Access**
+
+  Zedis can open files in your home directory. To use the SSH keys in ~/.ssh
+  for tunnels, run:
+
+     sudo snap connect zedis:ssh-keys
 license: Apache-2.0
 grade: stable
 confinement: strict
